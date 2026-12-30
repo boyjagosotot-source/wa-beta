@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      FILE_NAME: "boysz-chat-1.0.0-1"
+      FILE_NAME: "boysz-chat-1.0.0-2"
       APP_DIR: "source/boysz-chat-app"
     steps:
       - uses: actions/checkout@v7
@@ -39,8 +39,8 @@ jobs:
         run: gh release create "$TAG" output/* --target "$GITHUB_REF_NAME" --title "$TITLE" --notes "Dibuat lewat KiosPanel." --latest=false
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: "kiospanel-6157-android-1"
-          TITLE: "Boysz Chat 1.0.0 (1)"
+          TAG: "kiospanel-6157-android-2"
+          TITLE: "Boysz Chat 1.0.0 (2)"
 
   iphone:
     name: iPhone
